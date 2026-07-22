@@ -1,0 +1,43 @@
+{
+  "name": "assemble-fullstack-app",
+  "version": "1.2.9",
+  "description": "A CLI to quickly scaffold a full-stack app with Next.js, Tailwind CSS, Express, Prisma, and TypeScript — ready in seconds.",
+  "bin": {
+    "assemble-fullstack-app": "bin/index.js"
+  },
+  "license": "MIT",
+  "preferGlobal": true,
+  "author": "Deeptansh Nagar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DeeptanshNagar/assemble-fullstack-app.git"
+  },
+  "homepage": "https://github.com/DeeptanshNagar/assemble-fullstack-app#readme",
+  "bugs": {
+    "url": "https://github.com/DeeptanshNagar/assemble-fullstack-app/issues"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^14.0.0",
+    "execa": "^9.6.0",
+    "fs-extra": "^11.3.0"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "cli",
+    "fullstack",
+    "express",
+    "nextjs",
+    "tailwindcss",
+    "prisma",
+    "typescript",
+    "scaffold",
+    "starter"
+  ]
+}
